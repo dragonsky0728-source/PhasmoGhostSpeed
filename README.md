@@ -1,5 +1,4 @@
-<img width="438" height="439" alt="彩虹渐变文字动画_панели" src="https://github.com/user-attachments/assets/68b36fe1-9346-4f27-85b4-8ce1e0f9bd79" />
-
+<img width="1080" height="355" alt="彩虹渐变中文提示动画" src="https://github.com/user-attachments/assets/063f3de7-d7d6-4d29-9d2c-76faedd8b6af" />
 
 点击右边的Release，里面有恐鬼更新unity6引擎后（2026.11.25）最新更新的大版本v1.0.0，具体内容在那里面。
 后续版本联系制作者龙天沁，抖音号：Drasky0728
